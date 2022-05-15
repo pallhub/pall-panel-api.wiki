@@ -1,7 +1,7 @@
 # Introduction
 
 ### What is pall*panel*API
-is a API for Gameserver on *ALT:V*, this Interface is for Webpanels like Admin Control. *(more in doc.md)*
+is a API for Gameserver on *ALT:V*, this Interface is for Webpanels like Admin Control. _for example player list, kick, ban and live log_ *(more in doc.md)*
 
 ### Getting Started
 dependencies:
